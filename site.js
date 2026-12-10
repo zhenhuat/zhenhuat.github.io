@@ -7,7 +7,7 @@
     try { localStorage.setItem('theme', root.dataset.theme); } catch {}
   });
   const papers = [...document.querySelectorAll('.pub-item')];
-  let year = '2026', kind = 'all';
+  let year = document.querySelector('[data-year-filter].selected').dataset.yearFilter, kind = 'all';
   function update() {
     let count = 0;
     papers.forEach(p => { p.hidden = !((year === 'all' || p.dataset.year === year) && (kind === 'all' || p.dataset.kind === kind)); if (!p.hidden) count++; });
