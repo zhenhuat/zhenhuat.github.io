@@ -1,0 +1,91 @@
+<header><nav aria-label="Main navigation">
+  <a class="mark" href="#home" aria-label="Zhenhua Tang, home">ZT</a>
+  <div class="nav-links">
+    <a href="#research">Research</a><a href="#publication">Publications</a>
+    <a class="extra" href="#experience">Experience</a><a class="extra" href="#travels">Life</a>
+    <a href="cv.html">CV ↗</a><button id="theme" aria-label="Dark mode" title="Toggle color theme">◐</button>
+  </div>
+</nav></header>
+<main id="main">
+<section class="intro" id="about">
+  <div><h1>Zhenhua Tang <span lang="zh">唐振华</span></h1>
+    <p class="role">Postdoctoral Fellow<span class="dot"> · </span><span class="uni">University of Macau</span></p>
+  </div>
+  <img class="photo" alt="Zhenhua Tang" src="portrait-2026.jpg" width="240" height="280">
+  <div class="about">
+    <p class="lead">I study how machines can reconstruct human motion in 3D, understand how people interact, and generate grasps that match human intent.</p>
+    <p class="bio">I work with <a href="https://cmpun.github.io/">Prof. Chi-Man Pun</a> at the University of Macau. I earned my Ph.D. at Hefei University of Technology under <a href="https://faculty.hfut.edu.cn/hrc/zh_CN/index.htm">Prof. Richang Hong</a>. During my Ph.D., I spent a year at Singapore Management University with <a href="https://faculty.smu.edu.sg/profile/ngo-chong-wah-601">Prof. Chong Wah Ngo</a> through a joint doctoral training program funded by the China Scholarship Council (CSC).</p>
+  </div>
+  <div class="actions">
+    <a href="mailto:zhenhuat@foxmail.com">Email ↗</a>
+    <a href="https://scholar.google.com.hk/citations?hl=zh-CN&amp;user=5Iop66sAAAAJ">Google Scholar ↗</a>
+    <a href="https://github.com/zhenhuat">GitHub ↗</a><a href="cv.html">CV ↗</a>
+  </div>
+</section>
+<section id="news">
+  <h2>News</h2>
+  <div>
+    <p><time datetime="2026-12">Dec 2026</time><span><a href="#paper-peak">PEAK</a> and <a href="#paper-becare">BeCARE</a> were accepted at AAAI 2027.</span></p>
+    <p><time datetime="2026-11">Nov 2026</time><span><a href="#paper-3">FieldDiff</a> appeared at ACM Multimedia 2026.</span></p>
+    <p><time datetime="2026-07">Jul 2026</time><span><a href="#paper-1">Glimpse</a> appeared at ICML 2026. <a href="https://github.com/zhenhuat/Glimpse">Code ↗</a></span></p>
+  </div>
+</section>
+<section id="research">
+  <div class="bar"><h2>Selected research</h2><a href="#publication">All papers ↓</a></div>
+  $features
+  <aside class="ongoing"><h3>Action understanding</h3><p>How can a model tell how well someone performs an action, or identify who is interacting with whom in a crowded scene? My ongoing work explores action quality assessment and <a href="#projects">multi-person interaction recognition</a>.</p></aside>
+</section>
+<section id="publication">
+  <div class="bar"><h2>Publications</h2><a href="https://scholar.google.com.hk/citations?hl=zh-CN&amp;user=5Iop66sAAAAJ">Google Scholar ↗</a></div>
+  <p class="summary">$count published or accepted papers · $lead_count as first or corresponding author</p>
+  <form id="filters" class="tools" hidden>
+    <div class="switch" role="group" aria-label="Publication selection">
+      <button type="button" data-mode="all" aria-pressed="true">All</button>
+      <button type="button" data-mode="selected" aria-pressed="false">Selected</button>
+    </div>
+    <select name="year" aria-label="Publication year"><option value="">All years</option>$years</select>
+    <select name="topic" aria-label="Research topic"><option value="">All topics</option>$topics</select>
+    <select name="kind" aria-label="Publication type"><option value="">All venues</option><option value="conference">Conferences</option><option value="journal">Journals</option></select>
+    <output id="results" aria-live="polite"></output><button type="reset" id="clear" hidden>Reset</button>
+  </form>
+  <div id="papers">$publications</div>
+  <p id="empty" hidden>No publications match these filters. <button id="show-all">Show all papers</button></p>
+</section>
+$experience
+<details id="travels">
+  <summary><h2>Life beyond research</h2><span>10 photos</span></summary>
+  <div class="gallery" lang="zh">
+    <button><img loading="lazy" alt="我的家乡" src="guling.jpg">我的家乡</button>
+    <button><img loading="lazy" alt="柳州" src="liuzhou.jpg">柳州</button>
+    <button><img loading="lazy" alt="凤凰古城" src="fenghuang.jpg">凤凰古城</button>
+    <button><img loading="lazy" alt="深圳" src="shenzhen.jpg">深圳</button>
+    <button><img loading="lazy" alt="东西冲" src="xichong.jpg">东西冲</button>
+    <button><img loading="lazy" alt="北京" src="beijing.jpg">北京</button>
+    <button><img loading="lazy" alt="稻荷神社" src="daban.jpg">稻荷神社</button>
+    <button><img loading="lazy" alt="横琴" src="hengqin.jpg">横琴</button>
+    <button><img loading="lazy" alt="澳门" src="aomen.jpg">澳门</button>
+    <button><img loading="lazy" alt="新加坡" src="xinjiapo.jpg">新加坡</button>
+  </div>
+</details>
+</main>
+<footer>
+  <div class="contact"><h2>Contact</h2><a href="mailto:zhenhuat@foxmail.com">zhenhuat@foxmail.com</a><p>University of Macau · Macau SAR, China</p></div>
+  <section id="visitors" aria-label="Visitor map" hidden>
+    <div class="visitor-head">Visitor locations <button id="toggle-visitors" aria-label="Collapse visitor map" aria-expanded="true" aria-controls="visitor-body">−</button></div>
+    <div id="visitor-body">
+      <div id="visitor-widget"></div><p id="visitor-status" role="status">Loading map…</p>
+      <a id="visitor-link" target="_blank" rel="noopener noreferrer"><img id="visitor-map" alt="Approximate visitor locations"></a>
+      <a id="visitor-details" hidden rel="noopener noreferrer" target="_blank">MapMyVisitors statistics ↗</a>
+    </div>
+  </section>
+  <div class="bottom"><span>Zhenhua Tang · Updated December 2026</span><a href="#home">Back to top ↑</a></div>
+</footer>
+<dialog id="lightbox" aria-labelledby="caption">
+  <div class="dialog-bar"><p id="caption"></p><button class="close">Close ×</button></div>
+  <div class="image-wrap"><img alt=""></div>
+</dialog>
+<dialog id="quick" aria-label="Quick navigation">
+  <div class="dialog-bar"><h2>Go to</h2><button class="close">Close ×</button></div>
+  <input type="search" placeholder="Find a section or paper" aria-label="Find a section or paper">
+  <div id="matches"></div>
+</dialog>

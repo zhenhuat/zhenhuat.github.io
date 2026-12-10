@@ -1,0 +1,473 @@
+[
+  {
+    "id": "paper-peak",
+    "title": "PEAK: Precise and Persistent Concept Erasure via k-Sparse Autoencoders",
+    "year": 2027,
+    "kind": "conference",
+    "img": "figs/peak-framework-2027.png",
+    "links": {
+      "OpenReview": "https://openreview.net/forum?id=AESxSmRWHh"
+    },
+    "venue": "AAAI",
+    "topic": "Generative models",
+    "authors": [
+      "Man Jiang",
+      "Ouxiang Li",
+      "Weibao Xue",
+      "Zhenhua Tang",
+      "Yuan Wang",
+      "Shuo Wang",
+      "Yanbin Hao"
+    ],
+    "profiles": [
+      "https://openreview.net/profile?id=~Man_Jiang6",
+      "https://openreview.net/profile?id=~Ouxiang_Li1",
+      "https://openreview.net/profile?id=~Weibao_Xue1",
+      "https://openreview.net/profile?id=~Zhenhua_Tang1",
+      "https://openreview.net/profile?id=~Yuan_Wang39",
+      "https://openreview.net/profile?id=~Shuo_Wang9",
+      "https://openreview.net/profile?id=~Yanbin_Hao1"
+    ],
+    "accepted": true
+  },
+  {
+    "id": "paper-becare",
+    "title": "BeCARE: Budgeted Cache Refresh for Diffusion Transformer Acceleration",
+    "year": 2027,
+    "kind": "conference",
+    "img": "figs/becare-framework-2027.png",
+    "links": {
+      "OpenReview": "https://openreview.net/forum?id=JyExXwCwGb"
+    },
+    "venue": "AAAI",
+    "topic": "Generative models",
+    "authors": [
+      "Yuhang Zhang",
+      "Junxiang Qiu",
+      "Huixia Ben",
+      "Zhenhua Tang",
+      "Lin Liu",
+      "Shuo Wang",
+      "Yanbin Hao"
+    ],
+    "profiles": [
+      "https://openreview.net/profile?id=~Yuhang_Zhang29",
+      "https://openreview.net/profile?id=~Junxiang_Qiu1",
+      "https://openreview.net/profile?id=~Huixia_Ben1",
+      "https://openreview.net/profile?id=~Zhenhua_Tang1",
+      "https://openreview.net/profile?id=~Lin_Liu24",
+      "https://openreview.net/profile?id=~Shuo_Wang9",
+      "https://openreview.net/profile?id=~Yanbin_Hao1"
+    ],
+    "accepted": true
+  },
+  {
+    "id": "paper-1",
+    "title": "Glimpse: Geometry Learning of Multi-scale Structural Priors for 3D Pose Estimation",
+    "year": 2026,
+    "kind": "conference",
+    "img": "figs/glimpse-framework-2026.png",
+    "links": {
+      "Paper": "https://proceedings.mlr.press/v306/tang26p.html",
+      "Code": "https://github.com/zhenhuat/Glimpse",
+      "Poster": "https://github.com/zhenhuat/Glimpse/blob/main/assets/Glimpse-poster.png"
+    },
+    "venue": "ICML",
+    "topic": "Pose & motion",
+    "authors": [
+      "Zhenhua Tang",
+      "Jihua Peng",
+      "Yanbin Hao",
+      "Qiguang Miao",
+      "Chi-Man Pun"
+    ],
+    "volume": "306",
+    "pages": "119031--119045",
+    "selected": true,
+    "feature": [
+      "Glimpse",
+      "Recovering 3D pose under occlusion",
+      "When a joint is hidden, how much can we infer from the rest of the body? Glimpse combines cues along visible limbs with whole-body geometry to recover 3D pose from a single image."
+    ]
+  },
+  {
+    "id": "paper-2",
+    "title": "SNS-Grasp: Semantic-guided Noise Scaling for Grasp Generation",
+    "year": 2026,
+    "kind": "conference",
+    "img": "figs/sns_grasp_framework.png",
+    "links": {
+      "Paper": "https://doi.org/10.1609/aaai.v40i11.37909",
+      "PDF": "https://ojs.aaai.org/index.php/AAAI/article/download/37909/41871"
+    },
+    "venue": "AAAI",
+    "topic": "Grasp generation",
+    "authors": [
+      "Zhenhua Tang",
+      "Yudian Zheng",
+      "Yuzhang Zhong",
+      "Haolun Li",
+      "Yanbin Hao",
+      "Chi-Man Pun"
+    ],
+    "doi": "10.1609/aaai.v40i11.37909",
+    "volume": "40",
+    "number": "11",
+    "pages": "9484--9492",
+    "selected": true,
+    "feature": [
+      "SNS-Grasp",
+      "Generating grasps from human intent",
+      "Picking up an object to use it calls for a different grasp than handing it to someone. SNS-Grasp adjusts diffusion noise for individual finger joints to reflect the intended action."
+    ]
+  },
+  {
+    "id": "paper-3",
+    "title": "FieldDiff: Voting Field-Driven Diffusion with Uncertainty Guidance for 3D Hand Pose Estimation",
+    "year": 2026,
+    "kind": "conference",
+    "img": "",
+    "links": {
+      "Paper": "https://doi.org/10.1145/3767308.3835671"
+    },
+    "venue": "ACM MM",
+    "topic": "Pose & motion",
+    "authors": [
+      "Hao Yang",
+      "Zhenhua Tang",
+      "Chi-Man Pun"
+    ],
+    "doi": "10.1145/3767308.3835671",
+    "pages": "13087--13096"
+  },
+  {
+    "id": "paper-4",
+    "title": "Human-Structure-Aware Token Position Embedding for Tokenized Pose Estimation",
+    "year": 2026,
+    "kind": "journal",
+    "img": "",
+    "links": {
+      "Paper": "https://doi.org/10.1109/tip.2026.3700936"
+    },
+    "venue": "IEEE TIP",
+    "topic": "Pose & motion",
+    "authors": [
+      "Zejun Gu",
+      "Zhong-Qiu Zhao",
+      "Henghui Ding",
+      "Hao Shen",
+      "Zhenhua Tang",
+      "Zhao Zhang",
+      "De-Shuang Huang"
+    ],
+    "doi": "10.1109/tip.2026.3700936",
+    "volume": "35",
+    "pages": "6460--6472"
+  },
+  {
+    "id": "paper-5",
+    "title": "MedUAD: Task-aware Unsupervised Continual Learning for Multimodal Medical Anomaly Detection",
+    "year": 2026,
+    "kind": "journal",
+    "img": "",
+    "links": {
+      "Paper": "https://doi.org/10.1016/j.patcog.2026.114806"
+    },
+    "venue": "Pattern Recognition",
+    "topic": "Applications",
+    "authors": [
+      "Lei Zhao",
+      "Qika Lin",
+      "Xiaoming Qi",
+      "Bin Pu",
+      "Fuchen Zheng",
+      "Zhenhua Tang",
+      "Chunzheng Zhu",
+      "Chi-Man Pun"
+    ],
+    "doi": "10.1016/j.patcog.2026.114806",
+    "volume": "182",
+    "pages": "114806",
+    "issue_year": 2027
+  },
+  {
+    "id": "paper-6",
+    "title": "MotionRefineNet: Fine-Grained Pose Sequence Smoothing and Refinement",
+    "year": 2025,
+    "kind": "conference",
+    "img": "figs/motionrefine_framework.png",
+    "links": {
+      "Paper": "https://doi.org/10.1145/3746027.3754506"
+    },
+    "venue": "ACM MM",
+    "topic": "Pose & motion",
+    "authors": [
+      "Haolun Li",
+      "Weihuang Liu",
+      "Jiateng Liu",
+      "Zhenhua Tang",
+      "Chi-Man Pun",
+      "Qiguang Miao",
+      "Feng Xu",
+      "Hao Gao"
+    ],
+    "doi": "10.1145/3746027.3754506",
+    "pages": "5--14"
+  },
+  {
+    "id": "paper-7",
+    "title": "RAGG: Retrieval-Augmented Grasp Generation Model",
+    "year": 2025,
+    "kind": "conference",
+    "img": "figs/ragg_framework.png",
+    "links": {
+      "Paper": "https://doi.org/10.1609/aaai.v39i7.32786",
+      "PDF": "https://ojs.aaai.org/index.php/AAAI/article/download/32786/34941"
+    },
+    "venue": "AAAI",
+    "topic": "Grasp generation",
+    "authors": [
+      "Zhenhua Tang",
+      "Bin Zhu",
+      "Yanbin Hao",
+      "Chong-Wah Ngo",
+      "Richang Hong"
+    ],
+    "doi": "10.1609/aaai.v39i7.32786",
+    "volume": "39",
+    "number": "7",
+    "pages": "7311--7319",
+    "selected": true
+  },
+  {
+    "id": "paper-8",
+    "title": "Probabilistic Generative Approach for Ambiguity-Aware Parameter Extraction",
+    "year": 2025,
+    "kind": "journal",
+    "img": "",
+    "links": {
+      "Paper": "https://doi.org/10.1109/ted.2025.3594676"
+    },
+    "venue": "IEEE TED",
+    "topic": "Applications",
+    "authors": [
+      "Bolun Zeng",
+      "Zhenhua Tang",
+      "Yuanke Zhang",
+      "Qingsong Li",
+      "Changchun Zhou",
+      "Liling Qiu",
+      "Yuefeng Chen",
+      "Zikun Xiang",
+      "Jun Xu",
+      "Chao Luo",
+      "Guoping Guo"
+    ],
+    "doi": "10.1109/ted.2025.3594676",
+    "volume": "72",
+    "number": "10",
+    "pages": "5544--5550"
+  },
+  {
+    "id": "paper-9",
+    "title": "JPA: A Joint-Part Attention for Mitigating Overfocusing on 3D Human Pose Estimation",
+    "year": 2024,
+    "kind": "conference",
+    "img": "",
+    "links": {
+      "Paper": "https://doi.org/10.1007/978-981-97-8508-7_9"
+    },
+    "venue": "PRCV",
+    "topic": "Pose & motion",
+    "authors": [
+      "Dengqing Yang",
+      "Zhenhua Tang",
+      "Jinmeng Wu",
+      "Shuo Wang",
+      "Lechao Cheng",
+      "Yanbin Hao"
+    ],
+    "doi": "10.1007/978-981-97-8508-7_9",
+    "pages": "123--137",
+    "corresponding": true
+  },
+  {
+    "id": "paper-10",
+    "title": "Space-View Decoupled 3D Gaussians for Novel-View Synthesis of Mirror Reflections",
+    "year": 2024,
+    "kind": "conference",
+    "img": "",
+    "links": {
+      "Paper": "https://doi.org/10.1007/978-981-96-0125-7_7"
+    },
+    "venue": "PRICAI",
+    "topic": "3D vision",
+    "authors": [
+      "Zhenwu Wang",
+      "Zhuopeng Li",
+      "Zhenhua Tang",
+      "Yanbin Hao",
+      "Huasen He"
+    ],
+    "doi": "10.1007/978-981-96-0125-7_7",
+    "pages": "76--88"
+  },
+  {
+    "id": "paper-11",
+    "title": "3D Human Pose Estimation with Spatio-Temporal Criss-cross Attention",
+    "year": 2023,
+    "kind": "conference",
+    "img": "figs/cvpr23_stc.png",
+    "links": {
+      "PDF": "https://openaccess.thecvf.com/content/CVPR2023/papers/Tang_3D_Human_Pose_Estimation_With_Spatio-Temporal_Criss-Cross_Attention_CVPR_2023_paper.pdf",
+      "Code": "https://github.com/zhenhuat/STCFormer"
+    },
+    "venue": "CVPR",
+    "topic": "Pose & motion",
+    "authors": [
+      "Zhenhua Tang",
+      "Zhaofan Qiu",
+      "Yanbin Hao",
+      "Richang Hong",
+      "Ting Yao"
+    ],
+    "doi": "10.1109/cvpr52729.2023.00464",
+    "pages": "4790--4799",
+    "selected": true,
+    "feature": [
+      "STCFormer",
+      "Estimating 3D human pose from video",
+      "STCFormer splits attention across space and time to model how joints relate within a frame and how each joint moves across frames."
+    ]
+  },
+  {
+    "id": "paper-12",
+    "title": "RepEPnP: Weakly Supervised 3D Human Pose Estimation with EPnP Algorithm",
+    "year": 2023,
+    "kind": "conference",
+    "img": "",
+    "links": {
+      "Paper": "https://doi.org/10.1109/ijcnn54540.2023.10191300"
+    },
+    "venue": "IJCNN",
+    "topic": "Pose & motion",
+    "authors": [
+      "Huaijing Lai",
+      "Zhenhua Tang",
+      "Xiaoyan Zhang"
+    ],
+    "doi": "10.1109/ijcnn54540.2023.10191300",
+    "pages": "1--8"
+  },
+  {
+    "id": "paper-13",
+    "title": "MLP-JCG: Multi-Layer Perceptron with Joint-Coordinate Gating for Efficient 3D Human Pose Estimation",
+    "year": 2023,
+    "kind": "journal",
+    "img": "",
+    "links": {
+      "Paper": "https://doi.org/10.1109/tmm.2023.3240455"
+    },
+    "venue": "IEEE TMM",
+    "topic": "Pose & motion",
+    "authors": [
+      "Zhenhua Tang",
+      "Jia Li",
+      "Yanbin Hao",
+      "Richang Hong"
+    ],
+    "doi": "10.1109/tmm.2023.3240455",
+    "volume": "25",
+    "pages": "8712--8724"
+  },
+  {
+    "id": "paper-14",
+    "title": "FTCM: Frequency-Temporal Collaborative Module for Efficient 3D Human Pose Estimation in Video",
+    "year": 2023,
+    "kind": "journal",
+    "img": "",
+    "links": {
+      "Paper": "https://doi.org/10.1109/tcsvt.2023.3286402",
+      "Code": "https://github.com/zhenhuat/FTCM"
+    },
+    "venue": "IEEE TCSVT",
+    "topic": "Pose & motion",
+    "authors": [
+      "Zhenhua Tang",
+      "Yanbin Hao",
+      "Jia Li",
+      "Richang Hong"
+    ],
+    "doi": "10.1109/tcsvt.2023.3286402",
+    "volume": "34",
+    "number": "2",
+    "pages": "911--923",
+    "issue_year": 2024,
+    "selected": true
+  },
+  {
+    "id": "paper-15",
+    "title": "An Articulated Structure-Aware Network for 3D Human Pose Estimation",
+    "year": 2019,
+    "kind": "conference",
+    "img": "",
+    "links": {
+      "Paper": "https://proceedings.mlr.press/v101/tang19a.html"
+    },
+    "venue": "ACML",
+    "topic": "Pose & motion",
+    "authors": [
+      "Zhenhua Tang",
+      "Xiaoyan Zhang",
+      "Junhui Hou"
+    ],
+    "pages": "48--63",
+    "volume": "101"
+  },
+  {
+    "id": "paper-16",
+    "title": "3D human pose estimation via human structure-aware fully connected network",
+    "year": 2019,
+    "kind": "journal",
+    "img": "",
+    "links": {
+      "Paper": "https://doi.org/10.1016/j.patrec.2019.05.020"
+    },
+    "venue": "Pattern Recognition Letters",
+    "topic": "Pose & motion",
+    "authors": [
+      "Xiaoyan Zhang",
+      "Zhenhua Tang",
+      "Junhui Hou",
+      "Yanbin Hao"
+    ],
+    "doi": "10.1016/j.patrec.2019.05.020",
+    "volume": "125",
+    "pages": "404--410"
+  },
+  {
+    "id": "paper-17",
+    "title": "Pose-Based Composition Improvement for Portrait Photographs",
+    "year": 2018,
+    "kind": "journal",
+    "img": "",
+    "links": {
+      "Paper": "https://doi.org/10.1109/tcsvt.2018.2817231"
+    },
+    "venue": "IEEE TCSVT",
+    "topic": "Applications",
+    "authors": [
+      "Xiaoyan Zhang",
+      "Zhuopeng Li",
+      "Martin Constable",
+      "Kap Luk Chan",
+      "Zhenhua Tang",
+      "Gaoyang Tang"
+    ],
+    "doi": "10.1109/tcsvt.2018.2817231",
+    "volume": "29",
+    "number": "3",
+    "pages": "653--668",
+    "issue_year": 2019
+  }
+]
