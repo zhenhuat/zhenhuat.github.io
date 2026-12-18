@@ -479,7 +479,8 @@
     "authors": [],
     "links": {},
     "topic": "Generative models",
-    "accepted": true
+    "accepted": true,
+    "img": "figs/prl-framework-2027.png"
   },
   {
     "id": "paper-kips",
@@ -490,6 +491,7 @@
     "authors": [],
     "links": {},
     "topic": "Grasp generation",
-    "accepted": true
+    "accepted": true,
+    "img": "figs/kips-framework-2027.png"
   }
 ]
