@@ -108,7 +108,7 @@ def publication(p, cv=False):
     <div class="meta">{venue}{note}</div>
     <h3>{heading}</h3>
     <p class="authors">{", ".join(names)}</p>
-    {resources}
+{resources}
   </div>
 </article>"""
 
