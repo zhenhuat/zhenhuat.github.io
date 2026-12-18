@@ -9,7 +9,7 @@ papers = json.loads((ROOT / "publications.json").read_text(encoding="utf8"))
 papers.sort(key=lambda p: -p["year"])
 assert len({p["id"] for p in papers}) == len(papers)
 for p in papers:
-    assert "Zhenhua Tang" in p["authors"] and p["links"]
+    assert "Zhenhua Tang" in p["authors"] or (p.get("accepted") and not p["authors"])
     assert not p.get("img") or (ROOT / p["img"]).is_file()
     assert all(url.startswith("https://") for url in p["links"].values())
 
@@ -80,11 +80,17 @@ def publication(p, cv=False):
             name = f'<a href="{e(p["profiles"][i])}">{name}</a>'
         names.append(name)
     title = e(p["title"])
-    url = e(next(iter(p["links"].values())))
+    url = e(next(iter(p["links"].values()), ""))
+    heading = f'<a href="{url}">{title}</a>' if url else title
+    resources = ""
+    if p["authors"] and url:
+        resources = f'<div class="actions">{actions(p)}<button class="cite" aria-label="Show BibTeX for {title}">BibTeX</button></div><template>{e(bibtex(p))}</template>'
+    elif url:
+        resources = f'<div class="actions">{actions(p)}</div>'
     thumb = "" if cv else figure(p)
     if not cv and not thumb:
         thumb = f'<div class="journal-mark">{e(p["venue"])}<span>{p["year"]}</span></div>'
-    role = "First author" if p["authors"][0] == "Zhenhua Tang" else ""
+    role = "First author" if p["authors"][:1] == ["Zhenhua Tang"] else ""
     if p.get("corresponding"):
         role = "* Corresponding author"
     venue = e(p["venue"]) + " " + str(p["year"])
@@ -100,10 +106,9 @@ def publication(p, cv=False):
     return f"""<article id="{p['id']}" class="pub-item" data-year="{p['year']}" data-kind="{e(p['kind'])}" data-topic="{e(p['topic'])}" data-selected="{int(p.get('selected',False))}">
   {thumb}<div class="citation">
     <div class="meta">{venue}{note}</div>
-    <h3><a href="{url}">{title}</a></h3>
+    <h3>{heading}</h3>
     <p class="authors">{", ".join(names)}</p>
-    <div class="actions">{actions(p)}<button class="cite" aria-label="Show BibTeX for {title}">BibTeX</button></div>
-    <template>{e(bibtex(p))}</template>
+    {resources}
   </div>
 </article>"""
 
@@ -119,7 +124,7 @@ def render(name, **values):
 def build(cv):
     filename = "cv.html" if cv else "index.html"
     content = render(filename, experience=render("experience.html"),
-                     count=len(papers), lead_count=sum(p["authors"][0] == "Zhenhua Tang" or
+                     count=len(papers), lead_count=sum(p["authors"][:1] == ["Zhenhua Tang"] or
                                                      bool(p.get("corresponding")) for p in papers),
                      features="\n".join(feature(p) for p in papers if p.get("feature")),
                      years=options(sorted({p["year"] for p in papers}, reverse=True)),

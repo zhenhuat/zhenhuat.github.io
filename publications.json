@@ -469,5 +469,27 @@
     "number": "3",
     "pages": "653--668",
     "issue_year": 2019
+  },
+  {
+    "id": "paper-prl",
+    "title": "Relative Patch Response Learning for Generalizable AI-Generated Image Detection",
+    "year": 2027,
+    "kind": "conference",
+    "venue": "ICLR",
+    "authors": [],
+    "links": {},
+    "topic": "Generative models",
+    "accepted": true
+  },
+  {
+    "id": "paper-kips",
+    "title": "Hand Kinematics as an Implicit Physical Sensor for Egocentric Grasp Pressure Estimation",
+    "year": 2027,
+    "kind": "conference",
+    "venue": "ICLR",
+    "authors": [],
+    "links": {},
+    "topic": "Grasp generation",
+    "accepted": true
   }
 ]
